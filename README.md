@@ -42,12 +42,6 @@ The Postman for x402. Hit an endpoint, pay in USDC from your wallet, inspect the
 
 ---
 
-### 🛠️ Stack
-
-`TypeScript` · `React` · `Next.js` · `Tailwind` · `wagmi` · `viem` · `Postgres` · `MCP` · `x402`
-
-What I reach for most. But I pick up whatever a project needs; with AI, it’s like learning on steroids.
-
 ### 🌱 Open source contributions
 
 - **[helius core-ai](https://github.com/helius-labs/core-ai)** — fixed `helius stake create` and `helius stake unstake` in the CLI, which never loaded the `--keypair` file and called the SDK without the owner signer, so both failed on every call; added the first tests for the stake commands, landed as [#234](https://github.com/helius-labs/core-ai/pull/234)
